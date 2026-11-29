@@ -1,6 +1,8 @@
 # TIMBERFALL — physics sandbox
 
-[![make.fun](https://make.fun/badge/best-physics-sandbox-game-20261129-0300)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/people871/makefun-best-physics-sandbox-game-20261129-0300/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/people871/makefun-best-physics-sandbox-game-20261129-0300/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 A complete, original 2D physics sandbox that runs offline in a desktop
 browser from static files. No network, no external assets, no libraries —
@@ -58,6 +60,6 @@ synthesised WebAudio blips (place / snap / rumble / chime) — no audio files.
 ## Screenshots
 
 1. `1-collapse.jpg` — the 40-part tower mid-collapse, wind on, joints snapping.
-2. `2-vehicle.jpg` — the launcher cart airborne off the ramp.
+2. `2-vehicle.jpg` — the payload ball airborne off the ramp, launcher and target stack in view.
 3. `3-build.jpg` — build mode, ghost beam mid-drag over the half-built tower.
-4. `4-result.jpg` — the rope bridge held, cart mid-span, numbers live.
+4. `4-result.jpg` — launcher payoff, the target stack knocked over, payload ball at the right edge.
